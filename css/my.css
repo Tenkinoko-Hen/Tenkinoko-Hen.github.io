@@ -1,0 +1,8 @@
+/* Custom styles restored from Tenkinoko's 2021 Matery blog */
+
+/* Disable the rainbow purple overlay on cover banners so the original anime banner artwork shines cleanly */
+.bg-cover:after {
+    -webkit-animation: none !important;
+    animation: none !important;
+    background: transparent !important;
+}
